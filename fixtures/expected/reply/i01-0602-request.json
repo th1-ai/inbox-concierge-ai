@@ -1,0 +1,12 @@
+{
+  "provider": {
+    "subject": "Airport transfer request, Friday 5 June",
+    "body_md": "Hello,\n\nWe have a guest of The Marlow House who needs a car from the airport.\n\nGuest's own words: \"We arrive Friday at 14:30 on flight BA 214. Can you arrange a car from the airport for three people with luggage?\"\n\n- Date and time: Friday 5 June, flight BA 214 arriving at 14:30\n- Passengers: 3, with luggage\n- Estimate on our side: $85 per vehicle\n\nCan you confirm the pickup, the driver's name and a mobile number for the day?\n\nThank you",
+    "language": "en"
+  },
+  "guest": {
+    "subject": "Your airport car on Friday 5 June",
+    "body_md": "Hello Lena,\n\nThank you for your message. We have passed your request for a car on Friday 5 June, meeting flight BA 214 at 14:30, for three people with luggage, to City Car Service. The fare is about $85.\n\nWe will write again as soon as they reply.",
+    "language": "en"
+  }
+}

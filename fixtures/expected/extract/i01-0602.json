@@ -1,0 +1,13 @@
+{
+  "kind": "request",
+  "category": "transfer",
+  "date": "2026-06-05",
+  "time": "14:30",
+  "pickup": "the airport",
+  "dropoff": "The Marlow House",
+  "items": [
+    "car"
+  ],
+  "summary": "Car from the airport on Friday 5 June, flight BA 214 at 14:30, 3 guests with luggage, booking MH-51002.",
+  "confidence": 0.93
+}

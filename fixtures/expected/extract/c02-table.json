@@ -1,0 +1,13 @@
+{
+  "kind": "request",
+  "category": "table",
+  "date": "",
+  "time": "",
+  "pickup": "",
+  "dropoff": "",
+  "items": [
+    "dinner table"
+  ],
+  "summary": "Dinner table for 6 on the evening of arrival, one vegetarian.",
+  "confidence": 0.94
+}

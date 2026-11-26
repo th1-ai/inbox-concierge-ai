@@ -1,0 +1,13 @@
+{
+  "kind": "request",
+  "category": "transfer",
+  "date": "2026-06-20",
+  "time": "16:10",
+  "pickup": "",
+  "dropoff": "",
+  "items": [
+    "accessible car"
+  ],
+  "summary": "Accessible car from the airport on 20 June at 16:10, guest's mother uses a wheelchair.",
+  "confidence": 0.94
+}

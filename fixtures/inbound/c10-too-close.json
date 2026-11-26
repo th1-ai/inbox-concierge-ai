@@ -1,0 +1,14 @@
+{
+  "id": "c10-too-close",
+  "thread_id": "<c10-too-close@mail.example.com>",
+  "message_id": "<c10-too-close@mail.example.com>",
+  "from": "ruth.alvarez@example.com",
+  "from_name": "Ruth Alvarez",
+  "to": [
+    "concierge@example.com"
+  ],
+  "cc": [],
+  "subject": "Car from the airport today",
+  "body": "Hi,\n\nWe land today at 11:30 and would like a car to the hotel, please.\n\nRuth",
+  "received_at": "2026-06-02T09:00:00Z"
+}

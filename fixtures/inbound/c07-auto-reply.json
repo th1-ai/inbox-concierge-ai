@@ -1,0 +1,18 @@
+{
+  "id": "c07-auto-reply",
+  "thread_id": "<c07-auto-reply@mail.example.com>",
+  "message_id": "<c07-auto-reply@mail.example.com>",
+  "from": "jordan.hale@example.com",
+  "from_name": "Jordan Hale",
+  "to": [
+    "concierge@example.com"
+  ],
+  "cc": [],
+  "subject": "Automatic reply: Airport transfer on Friday",
+  "body": "I am out of the office until 9 June with limited access to email.",
+  "received_at": "2026-06-02T08:46:00Z",
+  "headers": {
+    "Auto-Submitted": "auto-replied",
+    "X-Autoreply": "yes"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "object",
+  "properties": {
+    "is_mine": {"type": "boolean"},
+    "intent": {
+      "type": "string",
+      "enum": ["pre_arrival_request", "transfer", "table_booking", "special_occasion",
+               "provider_reply", "thread_reply", "other"]
+    },
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "needs_person": {"type": "boolean"},
+    "reasons": {"type": "array", "items": {"type": "string"}}
+  },
+  "required": ["is_mine", "intent", "confidence", "needs_person", "reasons"],
+  "additionalProperties": false
+}

@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "transfer",
+  "confidence": 0.95,
+  "needs_person": true,
+  "reasons": [
+    "guest mentions a wheelchair"
+  ]
+}

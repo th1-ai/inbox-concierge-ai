@@ -1,0 +1,56 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_622fb8630d104cd6_1",
+  "dedup_key": "622fb8630d104cd6",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2026-06-02T13:10:00Z",
+  "updated_at": "2026-06-02T13:10:00Z",
+  "expires_at": "2026-06-02T17:10:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "concierge",
+    "address": "concierge@example.com"
+  },
+  "email": {
+    "message_id_header": "<c01-transfer@mail.example.com>",
+    "thread_id": "<c01-transfer@mail.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "jordan.hale@example.com",
+    "from_name": "Jordan Hale",
+    "to": [
+      "concierge@example.com"
+    ],
+    "cc": [],
+    "subject": "Airport transfer on Friday",
+    "received_at": "2026-06-02T07:40:00Z",
+    "language": "en",
+    "body_text": "Hello,\n\nWe arrive on Friday on flight BA 287, landing at 14:30. Could you arrange a car to bring us to the hotel? There will be 3 of us and we need 1 child seat.\n\nThank you,\nJordan",
+    "auto_submitted": false,
+    "attachments": []
+  },
+  "route": {
+    "agent": "concierge",
+    "intent": "transfer",
+    "confidence": 0.93,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2026-06-02T13:10:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "llm: transfer 0.93 -> concierge"
+    }
+  ],
+  "result": null
+}

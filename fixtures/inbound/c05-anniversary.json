@@ -1,0 +1,14 @@
+{
+  "id": "c05-anniversary",
+  "thread_id": "<c05-anniversary@mail.example.com>",
+  "message_id": "<c05-anniversary@mail.example.com>",
+  "from": "mei.tan@example.com",
+  "from_name": "Mei Tan",
+  "to": [
+    "concierge@example.com"
+  ],
+  "cc": [],
+  "subject": "Anniversary flowers",
+  "body": "Hello,\n\nWe are celebrating our anniversary during our stay. Could you arrange flowers in the room when we arrive on 12 June?\n\nMei",
+  "received_at": "2026-06-02T08:30:00Z"
+}

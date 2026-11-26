@@ -1,0 +1,7 @@
+{
+  "is_mine": true,
+  "intent": "special_occasion",
+  "confidence": 0.9,
+  "needs_person": false,
+  "reasons": []
+}

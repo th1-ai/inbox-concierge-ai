@@ -1,0 +1,152 @@
+[
+  {
+    "id": "res_1001",
+    "external_ref": "CONF-4400",
+    "status": "confirmed",
+    "check_in": "2026-06-05",
+    "check_out": "2026-06-08",
+    "room_type_id": "deluxe",
+    "adults": 2,
+    "children": 1,
+    "guest": {
+      "first_name": "Jordan",
+      "last_name": "Hale",
+      "email": "jordan.hale@example.com"
+    }
+  },
+  {
+    "id": "res_1002",
+    "external_ref": "CONF-4417",
+    "status": "confirmed",
+    "check_in": "2026-06-08",
+    "check_out": "2026-06-11",
+    "room_type_id": "suite",
+    "adults": 4,
+    "children": 2,
+    "guest": {
+      "first_name": "Priya",
+      "last_name": "Nair",
+      "email": "priya.nair@example.com"
+    }
+  },
+  {
+    "id": "res_1003",
+    "external_ref": "CONF-4423",
+    "status": "confirmed",
+    "check_in": "2026-06-10",
+    "check_out": "2026-06-14",
+    "room_type_id": "suite",
+    "adults": 6,
+    "children": 2,
+    "guest": {
+      "first_name": "Owen",
+      "last_name": "Reyes",
+      "email": "owen.reyes@example.com"
+    }
+  },
+  {
+    "id": "res_1004",
+    "external_ref": "CONF-4431",
+    "status": "confirmed",
+    "check_in": "2026-06-12",
+    "check_out": "2026-06-15",
+    "room_type_id": "deluxe",
+    "adults": 2,
+    "children": 0,
+    "guest": {
+      "first_name": "Mei",
+      "last_name": "Tan",
+      "email": "mei.tan@example.com"
+    }
+  },
+  {
+    "id": "res_1005",
+    "external_ref": "CONF-4471",
+    "status": "confirmed",
+    "check_in": "2026-06-04",
+    "check_out": "2026-06-07",
+    "room_type_id": "standard",
+    "adults": 2,
+    "children": 1,
+    "guest": {
+      "first_name": "Sam",
+      "last_name": "Okafor",
+      "email": "sam.okafor@example.com"
+    }
+  },
+  {
+    "id": "res_1006",
+    "external_ref": "CONF-4480",
+    "status": "confirmed",
+    "check_in": "2026-06-02",
+    "check_out": "2026-06-05",
+    "room_type_id": "standard",
+    "adults": 2,
+    "children": 0,
+    "guest": {
+      "first_name": "Ruth",
+      "last_name": "Alvarez",
+      "email": "ruth.alvarez@example.com"
+    }
+  },
+  {
+    "id": "res_1007",
+    "external_ref": "CONF-4502",
+    "status": "confirmed",
+    "check_in": "2026-06-20",
+    "check_out": "2026-06-23",
+    "room_type_id": "deluxe",
+    "adults": 3,
+    "children": 0,
+    "guest": {
+      "first_name": "Dev",
+      "last_name": "Patel",
+      "email": "dev.patel@example.com"
+    }
+  },
+  {
+    "id": "res_1008",
+    "external_ref": "MH-51002",
+    "status": "confirmed",
+    "check_in": "2026-06-05",
+    "check_out": "2026-06-08",
+    "room_type_id": "suite",
+    "adults": 3,
+    "children": 0,
+    "guest": {
+      "first_name": "Lena",
+      "last_name": "Fischer",
+      "email": "lena.fischer@example.com"
+    }
+  },
+  {
+    "id": "res_1009",
+    "external_ref": "CONF-4610",
+    "status": "confirmed",
+    "check_in": "2026-06-21",
+    "check_out": "2026-06-24",
+    "room_type_id": "suite",
+    "adults": 6,
+    "children": 0,
+    "guest": {
+      "first_name": "Marco",
+      "last_name": "Rinaldi",
+      "email": "marco.rinaldi@example.com"
+    }
+  },
+  {
+    "id": "res_1010",
+    "external_ref": "CONF-4655",
+    "status": "confirmed",
+    "check_in": "2026-07-06",
+    "check_out": "2026-07-09",
+    "room_type_id": "deluxe",
+    "adults": 2,
+    "children": 0,
+    "guest": {
+      "first_name": "Margaret",
+      "last_name": "Okafor",
+      "email": "margaret.okafor@example.com"
+    }
+  }
+]

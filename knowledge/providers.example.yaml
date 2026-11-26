@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------------------
+# providers.yaml - your approved provider list. The agent uses ONLY these.
+# `cp knowledge/providers.example.yaml knowledge/providers.yaml`, then replace
+# the four invented providers below with your own.
+#
+# key            short id, no spaces
+# name           how the guest and the team see the provider
+# email          where the request goes (the in-house restaurant is an internal address)
+# categories     transfer | table | occasion | room_setup (matched when no keyword hits)
+# keywords       whole words or phrases; a keyword hit beats a category match
+# unit           per_vehicle | per_person | per_cover | flat
+# price          per unit, in hotel.currency
+# lead_time_hours  the least notice the provider needs
+# language       the language of the request email to this provider
+# ---------------------------------------------------------------------------
+providers:
+  - key: marlow_room
+    name: "The Marlow Room (our restaurant)"
+    email: "restaurant@example.com"
+    categories: [table]
+    keywords: [marlow room, our restaurant, hotel restaurant]
+    unit: per_cover
+    price: 0
+    lead_time_hours: 4
+    language: en
+
+  - key: harbor_grill
+    name: "Harbor Grill"
+    email: "bookings@harborgrill.example.com"
+    categories: [table]
+    keywords: [harbor grill, steakhouse, steak]
+    unit: per_cover
+    price: 0
+    lead_time_hours: 24
+    language: en
+
+  - key: city_car
+    name: "City Car Service"
+    email: "dispatch@citycar.example.com"
+    categories: [transfer]
+    keywords: [airport transfer, car service, taxi, pickup, pick up, shuttle, transfer]
+    unit: per_vehicle
+    price: 85
+    lead_time_hours: 12
+    language: en
+
+  - key: petal_co
+    name: "Petal & Co Florist"
+    email: "orders@petalco.example.com"
+    categories: [occasion, room_setup]
+    keywords: [flowers, bouquet, roses, cake, balloons, champagne]
+    unit: flat
+    price: 540          # the florist's signature arrangement, one flat price
+    lead_time_hours: 24
+    language: en

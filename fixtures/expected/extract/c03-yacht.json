@@ -1,0 +1,13 @@
+{
+  "kind": "request",
+  "category": "other",
+  "date": "",
+  "time": "",
+  "pickup": "",
+  "dropoff": "",
+  "items": [
+    "yacht charter"
+  ],
+  "summary": "A day on a chartered yacht around 12 June for 8 people.",
+  "confidence": 0.94
+}

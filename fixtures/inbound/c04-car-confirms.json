@@ -1,0 +1,15 @@
+{
+  "id": "c04-car-confirms",
+  "thread_id": "<c04-car-confirms@mail.example.com>",
+  "message_id": "<c04-car-confirms@mail.example.com>",
+  "from": "dispatch@citycar.example.com",
+  "from_name": "City Car dispatch",
+  "to": [
+    "concierge@example.com"
+  ],
+  "cc": [],
+  "subject": "Re: Airport transfer on Friday [R-0001]",
+  "body": "Confirmed for Friday 5 June. The driver will meet your guests at arrivals at 14:30 with a name board. The fare is $100 flat, child seat included.\n\nCity Car Service dispatch",
+  "received_at": "2026-06-02T08:20:00Z",
+  "in_reply_to": "<c01-transfer-out@mail.example.com>"
+}

@@ -1,0 +1,12 @@
+{
+  "provider": {
+    "subject": "Dinner table for 6 on 8 June",
+    "body_md": "Hello,\n\nA guest of The Marlow House would like a table for 6 on 8 June in the evening (one vegetarian). There is no cost to book on our side.\n\nCan you confirm a table and a time?\n\nThank you",
+    "language": "en"
+  },
+  "guest": {
+    "subject": "Dinner on 8 June",
+    "body_md": "Hello Priya,\n\nOur own restaurant is fully booked on 8 June, so we are asking Harbor Grill, one of our partner restaurants, about a table for 6. We will write again as soon as they reply.",
+    "language": "en"
+  }
+}

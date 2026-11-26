@@ -1,0 +1,14 @@
+{
+  "id": "c08-wheelchair",
+  "thread_id": "<c08-wheelchair@mail.example.com>",
+  "message_id": "<c08-wheelchair@mail.example.com>",
+  "from": "dev.patel@example.com",
+  "from_name": "Dev Patel",
+  "to": [
+    "concierge@example.com"
+  ],
+  "cc": [],
+  "subject": "Accessible car from the airport on 20 June",
+  "body": "Hello,\n\nWe land on 20 June at 16:10. My mother uses a wheelchair. Please can you send an accessible car to meet us?\n\nDev",
+  "received_at": "2026-06-02T08:50:00Z"
+}

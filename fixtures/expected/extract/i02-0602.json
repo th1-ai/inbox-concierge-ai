@@ -1,0 +1,13 @@
+{
+  "kind": "request",
+  "category": "table",
+  "date": "2026-06-21",
+  "time": "20:00",
+  "pickup": "",
+  "dropoff": "",
+  "items": [
+    "dinner table"
+  ],
+  "summary": "Dinner table for 6 at the hotel restaurant at 20:00 on 21 June, the arrival night, one vegetarian.",
+  "confidence": 0.92
+}

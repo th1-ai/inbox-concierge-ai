@@ -1,0 +1,13 @@
+{
+  "kind": "request",
+  "category": "transfer",
+  "date": "2026-06-02",
+  "time": "11:30",
+  "pickup": "",
+  "dropoff": "",
+  "items": [
+    "car"
+  ],
+  "summary": "Car from the airport today, landing at 11:30.",
+  "confidence": 0.94
+}

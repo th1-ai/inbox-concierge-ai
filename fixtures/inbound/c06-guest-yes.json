@@ -1,0 +1,14 @@
+{
+  "id": "c06-guest-yes",
+  "thread_id": "<c06-guest-yes@mail.example.com>",
+  "message_id": "<c06-guest-yes@mail.example.com>",
+  "from": "mei.tan@example.com",
+  "from_name": "Mei Tan",
+  "to": [
+    "concierge@example.com"
+  ],
+  "cc": [],
+  "subject": "Re: Your anniversary flowers [R-0004]",
+  "body": "Yes please, go ahead with the flowers. Thank you!\n\nMei",
+  "received_at": "2026-06-02T08:45:00Z"
+}

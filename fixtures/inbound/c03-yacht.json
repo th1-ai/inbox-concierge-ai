@@ -1,0 +1,14 @@
+{
+  "id": "c03-yacht",
+  "thread_id": "<c03-yacht@mail.example.com>",
+  "message_id": "<c03-yacht@mail.example.com>",
+  "from": "owen.reyes@example.com",
+  "from_name": "Owen Reyes",
+  "to": [
+    "concierge@example.com"
+  ],
+  "cc": [],
+  "subject": "A yacht day during our stay",
+  "body": "Hello,\n\nWe would love to charter a yacht for a day while we are with you, for 8 people, around 12 June. Can you arrange it?\n\nOwen",
+  "received_at": "2026-06-02T08:05:00Z"
+}

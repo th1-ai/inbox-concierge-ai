@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "properties": {
+    "kind": {"type": "string", "enum": ["request", "provider_reply", "guest_reply"]},
+    "category": {
+      "type": "string",
+      "enum": ["transfer", "table", "occasion", "room_setup", "stay_note", "other", ""]
+    },
+    "date": {"type": "string"},
+    "time": {"type": "string"},
+    "pickup": {"type": "string"},
+    "dropoff": {"type": "string"},
+    "items": {"type": "array", "items": {"type": "string"}},
+    "summary": {"type": "string", "maxLength": 300},
+    "answer": {
+      "type": "string",
+      "enum": ["confirmed", "declined", "question", "yes", "no", "ack", "info", "unclear", ""]
+    },
+    "confirmed_time": {"type": "string"},
+    "price_stated": {"type": "boolean"},
+    "confirmed_price": {"type": "number"},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+  },
+  "required": ["kind", "confidence"],
+  "additionalProperties": false
+}

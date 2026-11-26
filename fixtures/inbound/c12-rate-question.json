@@ -1,0 +1,14 @@
+{
+  "id": "c12-rate-question",
+  "thread_id": "<c12-rate-question@mail.example.com>",
+  "message_id": "<c12-rate-question@mail.example.com>",
+  "from": "chris.doyle@example.com",
+  "from_name": "Chris Doyle",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Rates for 3 nights in July",
+  "body": "Hello, what is your best rate for 3 nights from 10 July for two adults?",
+  "received_at": "2026-06-02T09:06:00Z"
+}

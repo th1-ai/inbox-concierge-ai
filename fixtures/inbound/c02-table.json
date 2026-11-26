@@ -1,0 +1,14 @@
+{
+  "id": "c02-table",
+  "thread_id": "<c02-table@mail.example.com>",
+  "message_id": "<c02-table@mail.example.com>",
+  "from": "priya.nair@example.com",
+  "from_name": "Priya Nair",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Dinner table on arrival",
+  "body": "Hi,\n\nWe check in on 8 June. Could you book a table for 6 for dinner on arrival? One of us is vegetarian.\n\nThanks,\nPriya",
+  "received_at": "2026-06-02T07:55:00Z"
+}

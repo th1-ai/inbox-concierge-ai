@@ -1,0 +1,14 @@
+{
+  "kind": "request",
+  "category": "transfer",
+  "date": "",
+  "time": "14:30",
+  "pickup": "the airport",
+  "dropoff": "The Marlow House",
+  "items": [
+    "car",
+    "child seat"
+  ],
+  "summary": "Car from the airport on Friday, flight BA 287 landing at 14:30, 3 guests, 1 child seat.",
+  "confidence": 0.94
+}

@@ -1,0 +1,12 @@
+{
+  "provider": {
+    "subject": "Anniversary flowers for 12 June",
+    "body_md": "Hello,\n\nA guest of The Marlow House would like flowers in the room on arrival.\n\nGuest's own words: \"We are celebrating our anniversary during our stay. Could you arrange flowers in the room when we arrive on 12 June?\"\n\n- Date: Friday 12 June, before check-in\n- Estimate on our side: $540 flat\n\nCan you confirm you can deliver, and the final price?\n\nThank you",
+    "language": "en"
+  },
+  "guest": {
+    "subject": "Anniversary flowers for 12 June",
+    "body_md": "Hello Mei,\n\nHappy anniversary in advance. Our florist can prepare flowers for your room on 12 June for about $540. Nothing is arranged yet.\n\nIf you would like us to go ahead, please reply yes and we will contact the florist.",
+    "language": "en"
+  }
+}

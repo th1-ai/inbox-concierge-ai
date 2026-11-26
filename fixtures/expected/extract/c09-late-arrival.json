@@ -1,0 +1,13 @@
+{
+  "kind": "request",
+  "category": "stay_note",
+  "date": "",
+  "time": "",
+  "pickup": "",
+  "dropoff": "",
+  "items": [
+    "a cot"
+  ],
+  "summary": "Late arrival around 23:30 on 4 June and a cot in the room.",
+  "confidence": 0.94
+}

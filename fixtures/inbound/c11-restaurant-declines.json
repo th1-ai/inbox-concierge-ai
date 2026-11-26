@@ -1,0 +1,14 @@
+{
+  "id": "c11-restaurant-declines",
+  "thread_id": "<c11-restaurant-declines@mail.example.com>",
+  "message_id": "<c11-restaurant-declines@mail.example.com>",
+  "from": "restaurant@example.com",
+  "from_name": "Restaurant team",
+  "to": [
+    "concierge@example.com"
+  ],
+  "cc": [],
+  "subject": "Re: Dinner table on arrival [R-0002]",
+  "body": "Sorry, we are fully booked on 8 June and cannot take a party of 6.\n\nThe Marlow Room team",
+  "received_at": "2026-06-02T09:05:00Z"
+}

@@ -1,0 +1,102 @@
+# ---------------------------------------------------------------------------
+# agent.yaml - Inbox Concierge AI's own knobs. `make setup` copies this file to
+# config/agent.yaml; edit that copy, this example stays as a clean reference.
+#
+# The agent reads the emails guests send before they arrive (transfers, tables,
+# flowers, a cake, notes for the stay), picks a provider from YOUR approved list
+# and drafts two emails: one to the provider, one to the guest. A person approves
+# every email. Nothing is sent in `mode: shadow` (config/hotel.yaml).
+# ---------------------------------------------------------------------------
+
+# This agent reads the mailbox and the PMS. It never reads a chat channel.
+systems_used: [email, pms]
+
+# --- How work arrives (inbox-handoff/1, section 12.1) -----------------------
+intake:
+  mode: auto            # auto | handoff | imap
+  # auto    use the router's handoff folder when the router is running, else read
+  #         the mailbox yourself (imap).
+  # handoff only read the router's queue/concierge/ folder. Never open a mailbox.
+  # imap    read the mailboxes below and decide with the `gate` prompt whether an
+  #         email is a pre-arrival request.
+  gate_confidence: 0.80 # imap mode: the gate must be at least this sure
+  first_run_days: 7     # imap mode: how far back the first pass looks; later passes start
+                        # from the last pass that finished
+
+handoff:
+  dir: ../inbox-handoff # shared folder; a relative path starts at this repo's root
+  router_stale_minutes: 15
+  agent_stale_minutes: 60
+  claim_timeout_minutes: 30
+  ttl_hours: 4
+  max_hops: 2
+  retention_days: 30
+
+# --- Mailboxes the agent reads in imap mode (section 12.8) ------------------
+# Credentials come from .env: <env_prefix>EMAIL_ADDRESS, <env_prefix>EMAIL_PASSWORD,
+# <env_prefix>IMAP_HOST and so on. An empty env_prefix uses the plain variables.
+mailboxes:
+  - { name: reservations, address: "reservations@example.com", env_prefix: "" }
+  - { name: concierge,    address: "concierge@example.com",    env_prefix: "CONCIERGE_" }
+
+# Machine mail from these sender domains is never ignored by the prefilter.
+ota:
+  sender_domains:
+    - booking.com
+    - expedia.com
+    - expediapartnercentral.com
+    - booking.example.com
+    - expedia.example.com
+
+# --- The concierge rules ----------------------------------------------------
+concierge:
+  providers_file: knowledge/providers.yaml   # your approved list (see knowledge/README.md)
+  trusted_only: true          # must stay true in v1: no approved provider = a person decides
+  lookahead_days: 60          # link a request to a stay that starts within this many days
+  tables_without_stay: true   # a table request needs no booking on file
+  default_party: 2            # used (and said in the draft) when no party size is stated
+  child_seat_fee: 15          # per child seat on a per_vehicle transfer, in hotel currency
+  guest_confirm_above: 500    # estimate above this: the guest says yes before the provider is asked
+  chase_after_hours: 24       # no provider answer after this long: a chase draft
+  max_follow_ups: 2           # chase drafts per request, then a person takes over
+  # Any of these words in a request sends it to a person (medical, mobility, safety).
+  escalate_words:
+    - wheelchair
+    - mobility
+    - walker
+    - oxygen
+    - medical
+    - medication
+    - insulin
+    - doctor
+    - hospital
+    - ambulance
+    - pregnant
+    - disability
+    - emergency
+    - unsafe
+  # Fixed clock used only while systems.pms.adapter is `mock` (make demo, the tests, a first
+  # run on sample data), so the sample bookings never age out. With a real PMS the agent
+  # uses the current time in hotel.timezone and ignores this line.
+  demo_now: "2026-06-02T09:00:00"
+
+# Below this extract confidence a request goes to a person instead of being drafted on trust.
+confidence_threshold: 0.6
+
+# --- What the agent may do by itself ----------------------------------------
+# In v1 every email and PMS note stays a draft for your team. `send` is refused
+# with one readable line (inbox-handoff/1 section 12.9). Do not change these.
+autonomy:
+  provider_request: draft
+  guest_reply: draft
+  stay_note: draft
+
+# --- Recurring jobs ---------------------------------------------------------
+# `make schedule ARGS="--all"` prints one cron / launchd / systemd snippet per job.
+schedule:
+  main:
+    command: "tools/run.py --once"
+    cadence: "*/5 * * * *"     # every 5 minutes
+  chase:
+    command: "tools/chase.py"
+    cadence: "0 * * * *"       # hourly

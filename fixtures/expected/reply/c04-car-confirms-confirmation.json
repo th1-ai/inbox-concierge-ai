@@ -1,0 +1,12 @@
+{
+  "provider": {
+    "subject": "Thank you, Friday 5 June",
+    "body_md": "Hello,\n\nThank you. Your confirmation for Friday 5 June at 14:30 has reached us and we have noted the $100 fare.",
+    "language": "en"
+  },
+  "guest": {
+    "subject": "Your car on Friday 5 June",
+    "body_md": "Hello Jordan,\n\nGood news: City Car Service has confirmed your car for Friday 5 June. The driver will meet you at arrivals at 14:30 with a name board. The fare is $100, child seat included.",
+    "language": "en"
+  }
+}

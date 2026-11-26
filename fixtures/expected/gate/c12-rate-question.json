@@ -1,0 +1,9 @@
+{
+  "is_mine": false,
+  "intent": "other",
+  "confidence": 0.97,
+  "needs_person": false,
+  "reasons": [
+    "asks for a room rate: not a concierge request"
+  ]
+}

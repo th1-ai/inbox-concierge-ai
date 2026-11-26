@@ -1,0 +1,14 @@
+{
+  "id": "c01-transfer",
+  "thread_id": "<c01-transfer@mail.example.com>",
+  "message_id": "<c01-transfer@mail.example.com>",
+  "from": "jordan.hale@example.com",
+  "from_name": "Jordan Hale",
+  "to": [
+    "concierge@example.com"
+  ],
+  "cc": [],
+  "subject": "Airport transfer on Friday",
+  "body": "Hello,\n\nWe arrive on Friday on flight BA 287, landing at 14:30. Could you arrange a car to bring us to the hotel? There will be 3 of us and we need 1 child seat.\n\nThank you,\nJordan",
+  "received_at": "2026-06-02T07:40:00Z"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "request",
+  "category": "occasion",
+  "date": "",
+  "time": "",
+  "pickup": "",
+  "dropoff": "",
+  "items": [
+    "flowers"
+  ],
+  "summary": "Anniversary flowers in the room on arrival, 12 June.",
+  "confidence": 0.94
+}

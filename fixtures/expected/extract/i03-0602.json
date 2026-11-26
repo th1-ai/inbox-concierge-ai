@@ -1,0 +1,14 @@
+{
+  "kind": "request",
+  "category": "occasion",
+  "date": "2026-07-06",
+  "time": "",
+  "pickup": "",
+  "dropoff": "",
+  "items": [
+    "flowers",
+    "dinner table"
+  ],
+  "summary": "Anniversary stay from 6 July: flowers in the room and a quiet table for two on the first evening.",
+  "confidence": 0.9
+}

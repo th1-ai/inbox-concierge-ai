@@ -1,0 +1,9 @@
+{
+  "kind": "provider_reply",
+  "answer": "confirmed",
+  "confirmed_time": "14:30",
+  "price_stated": true,
+  "confirmed_price": 100,
+  "summary": "City Car Service confirmed Friday 14:30 at $100.",
+  "confidence": 0.97
+}

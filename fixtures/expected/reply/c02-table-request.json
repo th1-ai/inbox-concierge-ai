@@ -1,0 +1,12 @@
+{
+  "provider": {
+    "subject": "Dinner table for 6 on 8 June",
+    "body_md": "Hello team,\n\nA guest arriving on 8 June would like a table for dinner.\n\nGuest's own words: \"Could you book a table for 6 for dinner on arrival? One of us is vegetarian.\"\n\n- Date: Monday 8 June, evening (time to be agreed)\n- Party: 6, one vegetarian\n- Cost to book: no charge\n\nCan you confirm a table and a time?\n\nThank you",
+    "language": "en"
+  },
+  "guest": {
+    "subject": "Dinner on 8 June",
+    "body_md": "Hello Priya,\n\nThank you for your message. We have passed your request for a table for 6 on 8 June to our restaurant team and noted that one guest is vegetarian.\n\nWe will write again as soon as they reply.",
+    "language": "en"
+  }
+}

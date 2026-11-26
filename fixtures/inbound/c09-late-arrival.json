@@ -1,0 +1,14 @@
+{
+  "id": "c09-late-arrival",
+  "thread_id": "<c09-late-arrival@mail.example.com>",
+  "message_id": "<c09-late-arrival@mail.example.com>",
+  "from": "lena.brandt@example.com",
+  "from_name": "Lena Brandt",
+  "to": [
+    "concierge@example.com"
+  ],
+  "cc": [],
+  "subject": "Booking CONF-4471: late arrival and a cot",
+  "body": "Hello,\n\nI am writing about my brother's booking CONF-4471. We will arrive late on 4 June, around 23:30, and would like a cot in the room.\n\nThanks,\nLena",
+  "received_at": "2026-06-02T08:55:00Z"
+}
