@@ -32,7 +32,7 @@ from core.config import ConfigError, Settings, repo_root  # noqa: E402
 from core.i18n import detect_language  # noqa: E402
 from core.llm import LLMSchemaError, complete  # noqa: E402
 from core.log import get_logger  # noqa: E402
-from core.store import Item, Store, utcnow  # noqa: E402
+from core.store import Item, Store, sql_name, utcnow  # noqa: E402
 from core.templates import build_prompt  # noqa: E402
 
 from tools import arrange_engine as eng  # noqa: E402
@@ -269,7 +269,7 @@ def request_for_item(store: Store, item_id: str) -> dict | None:
 def set_request(ctx: Ctx, req_id: str, **fields: Any) -> None:
     if not fields:
         return
-    cols = ", ".join(f"{k}=?" for k in fields)
+    cols = ", ".join(f"{sql_name(k)}=?" for k in fields)
     ctx.store.db.execute(f"UPDATE requests SET {cols}, updated_at=? WHERE id=?",
                          [*fields.values(), utcnow(), req_id])
 
